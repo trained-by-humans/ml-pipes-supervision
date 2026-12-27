@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.6
+
+### Changed
+
+- Require ml-pipes Core and Vision 0.1.4.
+- Extend Supervision support through the 0.34 series. Keep the 0.30.0
+  minimum so the optional Roboflow Inference integration can use a
+  compatible Supervision version.
+
+[Full comparison with 0.1.5](https://github.com/trained-by-humans/ml-pipes-supervision/compare/v0.1.5...v0.1.6)
+
 ## 0.1.5
 
 ### Changed
