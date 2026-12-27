@@ -383,7 +383,7 @@ def test_clip_strict_validation_rejects_bare_ndarray(annotate):
     # Bare arrays have no concrete dtype: trained-by-humans/ml-pipes#88.
     with pytest.raises(
         PipelineValidationError,
-        match=r"Strict mode violation.*DetectionsClipBoxes.*output type is unresolved",
+        match=r"Strict mode violation.*DetectionsClipBoxes.*input type is unresolved",
     ):
         Pipeline(operators).validate(
             pipeline_input_type=tuple[np.ndarray, sv.Detections], strict=True,
