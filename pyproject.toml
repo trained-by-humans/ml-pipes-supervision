@@ -57,7 +57,7 @@ test = [
     "pytest>=8",
 ]
 docs = [
-    "mkdocs-pixel-lab==0.2.0",
+    "mkdocs-pixel-lab==0.2.6",
 ]
 
 [tool.hatch.build.targets.wheel]
